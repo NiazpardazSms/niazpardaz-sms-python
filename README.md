@@ -1,6 +1,6 @@
 # NiazpardazSms SDK for Python
 
-کتابخانه رسمی پایتون برای کار با API پیامکی نیازپرداز
+کتابخانه رسمی پایتون برای کار با پنل پیامکی نیازپرداز
 
 [![PyPI](https://img.shields.io/pypi/v/niazpardazSms.svg)](https://pypi.org/project/niazpardazSms)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
