@@ -1,0 +1,9 @@
+# Core dependencies (none required - uses Python standard library)
+
+# Optional dependencies for async support:
+# aiohttp>=3.8.0  # For async client with aiohttp
+# httpx>=0.24.0   # For async client with httpx
+
+# Development dependencies:
+# pytest>=7.0.0
+# pytest-asyncio>=0.21.0
